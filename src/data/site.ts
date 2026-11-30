@@ -282,27 +282,25 @@ export const claritySteps = [
 ]
 
 /**
- * Reviews from Clarity Talks clients.
- * TODO: Replace these placeholders with real reviews (with each client's permission).
+ * Testimonials from Clarity Talks clients, word for word.
+ * Line breaks inside a quote are kept on the page.
+ * `detail` is optional (e.g. the plan they used).
  */
-export const reviews: { quote: string; name: string; detail: string }[] = [
+export const reviews: { quote: string; name: string; detail?: string }[] = [
   {
     quote:
-      'Add a real client review here — what they were carrying before the session, and the clarity they walked away with.',
-    name: 'Client name',
-    detail: 'Hourly Diet · Virtual',
+      "The clarity sessions have helped me realise that I am capable of much more than I give myself credit for. Beyond helping me offload my thoughts and gain perspective, what I find most valuable is the process itself. Rather than simply telling me what to do, he asks the right questions that help me think through situations, discover solutions, and gain clarity for myself. It's an experience that doesn't just help you solve today's problems but equips you to approach future challenges independently.",
+    name: 'Sam...',
   },
   {
-    quote:
-      'Add a second review here. Short, honest quotes work best — two or three sentences about the experience.',
-    name: 'Client name',
-    detail: 'One Month Diet',
-  },
-  {
-    quote:
-      'Add a third review here. You can mention the plan they used so new visitors can relate to their journey.',
-    name: 'Client name',
-    detail: 'Three Months Diet',
+    quote: [
+      'I started having life clarity talks about life with Uncle Adura at a time when I needed clarity about some certain things about life.',
+      'I had so many questions, I was curious on so many things; career, relationship, study, etc.',
+      'From time to time, Uncle Adura made it a priority to guide me, direct me, pray with me and pray for me.',
+      'I always looked forward to calls from Uncle Ádùrá and I always leave each call better than I joined.',
+      "Those little moments have shaped me into what I've become and still becoming.",
+    ].join('\n'),
+    name: 'David. P.',
   },
 ]
 

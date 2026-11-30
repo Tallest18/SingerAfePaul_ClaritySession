@@ -223,19 +223,21 @@ export default function ClarityTalks() {
             </Reveal>
           </div>
 
-          <RevealGroup className="mt-14 grid gap-5 md:grid-cols-3" stagger={0.1}>
+          <RevealGroup className="mt-14 grid gap-5 md:grid-cols-2" stagger={0.1}>
             {reviews.map((r, i) => (
               <RevealItem key={i} className="h-full">
-                <figure className="flex h-full flex-col rounded-3xl border border-line bg-white p-8 transition-shadow duration-500 hover:shadow-[0_30px_60px_-40px_rgba(11,23,54,0.5)]">
+                <figure className="flex h-full flex-col rounded-3xl border border-line bg-white p-8 transition-shadow duration-500 hover:shadow-[0_30px_60px_-40px_rgba(11,23,54,0.5)] md:p-10">
                   <Quote className="size-8 fill-ember-100 text-ember-500" />
-                  <blockquote className="mt-6 flex-1 font-serif text-[1.2rem] leading-relaxed text-ink">“{r.quote}”</blockquote>
+                  <blockquote className="mt-6 flex-1 text-[1.05rem] leading-[1.8] whitespace-pre-line text-ink md:text-[1.1rem]">
+                    “{r.quote}”
+                  </blockquote>
                   <figcaption className="mt-8 flex items-center gap-4 border-t border-line pt-6">
-                    <span className="flex size-11 items-center justify-center rounded-full bg-navy-950 font-serif text-white">
+                    <span className="flex size-11 items-center justify-center rounded-full bg-navy-950 font-semibold text-white">
                       {r.name.charAt(0)}
                     </span>
                     <span>
-                      <span className="block font-medium text-ink">{r.name}</span>
-                      <span className="block text-[0.85rem] text-muted">{r.detail}</span>
+                      <span className="block font-semibold text-ink">{r.name}</span>
+                      {r.detail && <span className="block text-[0.85rem] text-muted">{r.detail}</span>}
                     </span>
                   </figcaption>
                 </figure>
