@@ -223,21 +223,28 @@ export default function ClarityTalks() {
             </Reveal>
           </div>
 
-          <RevealGroup className="mt-14 grid gap-5 md:grid-cols-2" stagger={0.1}>
+          <RevealGroup className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-3" stagger={0.1}>
             {reviews.map((r, i) => (
-              <RevealItem key={i} className="h-full">
-                <figure className="flex h-full flex-col rounded-3xl border border-line bg-white p-8 transition-shadow duration-500 hover:shadow-[0_30px_60px_-40px_rgba(11,23,54,0.5)] md:p-10">
-                  <Quote className="size-8 fill-ember-100 text-ember-500" />
-                  <blockquote className="mt-6 flex-1 text-[1.05rem] leading-[1.8] whitespace-pre-line text-ink md:text-[1.1rem]">
+              <RevealItem
+                key={i}
+                className={cn(
+                  'h-full',
+                  // on two-column screens, a last odd testimonial spans the full width
+                  reviews.length % 2 === 1 && i === reviews.length - 1 && 'md:col-span-2 lg:col-span-1',
+                )}
+              >
+                <figure className="flex h-full flex-col rounded-2xl border border-line bg-white p-6 transition-shadow duration-500 hover:shadow-[0_30px_60px_-40px_rgba(11,23,54,0.5)] md:p-7">
+                  <Quote className="size-6 fill-ember-100 text-ember-500" />
+                  <blockquote className="mt-4 flex-1 text-[0.92rem] leading-[1.7] whitespace-pre-line text-body">
                     “{r.quote}”
                   </blockquote>
-                  <figcaption className="mt-8 flex items-center gap-4 border-t border-line pt-6">
-                    <span className="flex size-11 items-center justify-center rounded-full bg-navy-950 font-semibold text-white">
+                  <figcaption className="mt-6 flex items-center gap-3 border-t border-line pt-5">
+                    <span className="flex size-9 items-center justify-center rounded-full bg-navy-950 text-sm font-semibold text-white">
                       {r.name.charAt(0)}
                     </span>
                     <span>
-                      <span className="block font-semibold text-ink">{r.name}</span>
-                      {r.detail && <span className="block text-[0.85rem] text-muted">{r.detail}</span>}
+                      <span className="block text-[0.92rem] font-semibold text-ink">{r.name}</span>
+                      {r.detail && <span className="block text-[0.8rem] text-muted">{r.detail}</span>}
                     </span>
                   </figcaption>
                 </figure>

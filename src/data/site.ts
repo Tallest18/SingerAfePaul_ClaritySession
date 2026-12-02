@@ -294,6 +294,14 @@ export const reviews: { quote: string; name: string; detail?: string }[] = [
   },
   {
     quote: [
+      "We've had conversations at different points, and I can genuinely say that some of your words of advice, encouragement and perspectives have stayed with me and helped me navigate certain situations.",
+      "I appreciate the wisdom you share, your willingness to offer guidance, and the little things you say that sometimes come at just the right time.",
+      "It's not every day you come across people whose words genuinely leave a positive impression on you, and I'm grateful that I've had the opportunity to learn from some of yours.",
+    ].join('\n\n'),
+    name: 'Janet',
+  },
+  {
+    quote: [
       'I started having life clarity talks about life with Uncle Adura at a time when I needed clarity about some certain things about life.',
       'I had so many questions, I was curious on so many things; career, relationship, study, etc.',
       'From time to time, Uncle Adura made it a priority to guide me, direct me, pray with me and pray for me.',
