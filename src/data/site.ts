@@ -82,6 +82,11 @@ export type Need = {
   answer: string
   text: string
   icon: LucideIcon
+  /**
+   * Specific things people ask for under this need. Shown under the statement,
+   * and each opens its own ready-made WhatsApp message.
+   */
+  options?: string[]
   /** internal page that goes deeper on this need */
   to?: string
   toLabel?: string
@@ -135,11 +140,10 @@ export const needs: Need[] = [
   {
     id: 'buy',
     need: 'I need to buy something',
-    answer: 'Music & resources',
-    text: 'Listen to and support the music — tracks, albums and videos — and ask about other available music resources.',
+    options: ['my personal instrument', 'bulk buying', 'instrument accessories'],
+    answer: 'Instruments & accessories',
+    text: 'Whether it’s your personal instrument, bulk buying or instrument accessories — tell us what you need and we’ll help you get it.',
     icon: ShoppingBag,
-    to: '/music',
-    toLabel: 'Tracks & albums',
   },
   {
     id: 'research',
