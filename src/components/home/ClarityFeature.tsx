@@ -70,7 +70,7 @@ export function ClarityFeature() {
             <Button href={clarityBookingUrl} icon={<CalendarCheck className="size-4" />}>
               Book a session
             </Button>
-            <Button to="/clarity-talks" variant="outline">
+            <Button to="/claritytalks" variant="outline">
               Explore Clarity Talks
             </Button>
           </Reveal>

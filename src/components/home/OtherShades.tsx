@@ -7,7 +7,7 @@ import { RevealGroup, RevealItem } from '../ui/Reveal'
 import { SectionHeading } from '../ui/SectionHeading'
 
 const visuals: Record<string, { img?: string; position?: string }> = {
-  '/clarity-talks': { img: scene, position: 'object-[60%_30%]' },
+  '/claritytalks': { img: scene, position: 'object-[60%_30%]' },
   '/music': { img: ytThumb('0-GxSOTu_oo', 'hq'), position: 'object-center' },
   '/research': {},
   '/about': { img: portrait, position: 'object-[50%_25%]' },

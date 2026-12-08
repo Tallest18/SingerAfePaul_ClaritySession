@@ -26,7 +26,7 @@ npm run preview   # preview the production build
 | Route | Page |
 | --- | --- |
 | `/` | Home: the narrative, the intention and motivation, the "I need…" list, Clarity Talks, music, other shades |
-| `/clarity-talks` | Clarity Talks with Singer Afe Paul: services and prices, how it works, reviews, links |
+| `/claritytalks` | Clarity Talks with Singer Afe Paul: services and prices, how it works, reviews, links |
 | `/music` | Singer Afe Paul Tracks & Albums: latest release, the *Lord of Christmas* album, the video collection |
 | `/research` | Music Research: areas of inquiry, research mentorship |
 | `/about` | Who is Aduragbemi Paul Afe? |

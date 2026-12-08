@@ -16,7 +16,7 @@ export default function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<Home />} />
-          <Route path="clarity-talks" element={<ClarityTalks />} />
+          <Route path="claritytalks" element={<ClarityTalks />} />
           <Route path="music" element={<Music />} />
           <Route path="research" element={<Research />} />
           <Route path="about" element={<About />} />

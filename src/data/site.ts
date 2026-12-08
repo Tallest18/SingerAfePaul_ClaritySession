@@ -101,7 +101,7 @@ export const needs: Need[] = [
     icon: GraduationCap,
   },
   {
-    id: 'plan-event',
+    id: 'planevent',
     need: 'I need to plan a musical event',
     answer: 'Music consultancy & event planning',
     text: 'From concept and programme flow to selecting musicians, rehearsals and sound — plan an event that serves its purpose beautifully.',
@@ -134,7 +134,7 @@ export const needs: Need[] = [
     answer: 'Clarity Talks',
     text: 'A safe, confidential conversation. Sometimes you simply need someone to listen, ask the right questions and help you think.',
     icon: HeartHandshake,
-    to: '/clarity-talks',
+    to: '/claritytalks',
     toLabel: 'About Clarity Talks',
   },
   {
@@ -174,14 +174,14 @@ export type Booking = { id: string; label: string; hint: string; icon: LucideIco
  * `to` opens the contact form with the matching "I need…" option pre-selected.
  * Clarity Sessions are booked through their own Google Form (opens in a new tab).
  */
-const bookFor = (needId: string) => `/contact?need=${needId}#message-form`
+const bookFor = (needId: string) => `/contact?need=${needId}#messageform`
 
 export const bookings: Booking[] = [
   { id: 'clarity', label: 'Personal Clarity Session', hint: 'Virtual or in person · booking form', icon: Compass, to: clarityBookingUrl },
   { id: 'learn', label: 'Music lessons', hint: 'Voice, violin & music theory', icon: GraduationCap, to: bookFor('learn') },
   { id: 'choir', label: 'Choir training', hint: 'Clinics, rehearsals & vocal technique', icon: Users, to: bookFor('choir') },
   { id: 'perform', label: 'Ministration / performance', hint: 'Singers & instrumentalists for your event', icon: MicVocal, to: bookFor('perform') },
-  { id: 'plan-event', label: 'Event planning & consultancy', hint: 'Plan a musical event that works', icon: CalendarDays, to: bookFor('plan-event') },
+  { id: 'planevent', label: 'Event planning & consultancy', hint: 'Plan a musical event that works', icon: CalendarDays, to: bookFor('planevent') },
   { id: 'career', label: 'Music career guidance', hint: 'Start or grow your music career', icon: Rocket, to: bookFor('career') },
   { id: 'research', label: 'Research mentorship', hint: 'Guidance for music researchers', icon: BookOpenText, to: bookFor('research') },
 ]
@@ -199,7 +199,7 @@ export type Shade = {
 
 export const shades: Shade[] = [
   {
-    to: '/clarity-talks',
+    to: '/claritytalks',
     title: 'Clarity Talks with Singer Afe Paul',
     short: 'Clarity Talks',
     blurb: 'Personal Clarity Sessions — virtual or in person — to help you see your next step clearly.',

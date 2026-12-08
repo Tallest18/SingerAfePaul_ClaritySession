@@ -130,7 +130,7 @@ export default function Contact() {
           {/* form */}
           <Reveal delay={0.1} className="lg:col-span-7">
             <form
-              id="message-form"
+              id="messageform"
               onSubmit={sendWhatsapp}
               className="rounded-[2rem] border border-line bg-cream p-6 shadow-[0_40px_80px_-60px_rgba(11,23,54,0.5)] sm:p-10"
             >

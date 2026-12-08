@@ -40,7 +40,7 @@ export default function ClarityTalks() {
           <Button href={clarityBookingUrl} icon={<CalendarCheck className="size-4" />}>
             Book a session
           </Button>
-          <Button to="/clarity-talks#plans" variant="outline" icon={<ArrowDown className="size-4" />}>
+          <Button to="/claritytalks#plans" variant="outline" icon={<ArrowDown className="size-4" />}>
             See the plans
           </Button>
           <Button
